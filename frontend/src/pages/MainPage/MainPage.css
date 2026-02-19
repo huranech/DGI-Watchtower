@@ -1,0 +1,85 @@
+/* Radar.css */
+.radar-container {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.radar-title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.radar-description {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.radar-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.radar-table thead {
+  background-color: #2c3e50;
+  color: white;
+}
+
+.radar-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+.radar-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.radar-table tbody tr:hover {
+  background-color: #f8f9fa;
+  transition: background-color 0.2s ease;
+}
+
+.ticker-name {
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.yield-value {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+/* Badges de Salud DGI */
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.health-alta {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.health-media {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.health-baja {
+  background-color: #f8d7da;
+  color: #721c24;
+}
